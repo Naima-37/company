@@ -1,0 +1,222 @@
+/* Customer Reviews Page Styles */
+
+.reviews-section {
+    background: var(--light-bg);
+    padding: 60px 0 40px 0;
+}
+
+.review-slider-container {
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    position: relative;
+    padding: 0 2rem;
+    overflow-x: auto;
+}
+
+.review-slider {
+    display: flex;
+    overflow: visible;
+    min-height: 320px;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.review-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    padding: 2rem 2rem 1.5rem 2rem;
+    margin: 0;
+    min-width: 260px;
+    max-width: 300px;
+    flex: 0 0 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.3s, transform 0.3s;
+    position: relative;
+}
+
+.review-card .review-stars {
+    color: #ffc107;
+    font-size: 1.3rem;
+    margin-bottom: 0.7rem;
+}
+
+.review-card .review-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0.7rem;
+    border: 3px solid var(--primary-color);
+}
+
+.review-card .review-name {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.3rem;
+    font-size: 1.1rem;
+}
+
+.review-card .review-desc {
+    color: var(--text-dark);
+    font-size: 1.05rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.review-slider-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+}
+
+.review-slider-btn {
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: background 0.2s;
+}
+
+.review-slider-btn:hover {
+    background: var(--secondary-color);
+}
+
+.review-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.7rem;
+}
+
+.review-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    transition: background 0.2s;
+}
+
+.review-dot.active {
+    background: var(--primary-color);
+}
+
+/* Reviews Table */
+.reviews-table-section {
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    padding: 2rem 1.5rem;
+}
+
+.reviews-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1rem;
+}
+
+.reviews-table th, .reviews-table td {
+    padding: 0.7rem 0.6rem;
+    text-align: left;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.reviews-table th {
+    color: var(--primary-color);
+    font-weight: 700;
+    background: #f5f7fa;
+}
+
+.reviews-table td .review-stars {
+    color: #ffc107;
+    font-size: 1.1rem;
+}
+
+/* Review Form */
+.review-form-section {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    padding: 2.5rem 2rem 2rem 2rem;
+}
+
+.review-form .form-label {
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.review-form .form-control, .review-form .form-select {
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.review-form .star-rating {
+    font-size: 1.5rem;
+    color: #ffc107;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.review-form .star-rating .fa-star {
+    transition: color 0.2s;
+}
+
+.review-form .btn-primary {
+    padding: 0.6rem 2.2rem;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Remove blue outline from form inputs, textareas, and selects */
+.review-form input:focus, .review-form textarea:focus, .review-form select:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+@media (max-width: 1100px) {
+    .review-card {
+        min-width: 220px;
+        max-width: 260px;
+        flex: 0 0 260px;
+    }
+}
+
+@media (max-width: 900px) {
+    .review-slider {
+        gap: 1rem;
+    }
+    .review-card {
+        min-width: 200px;
+        max-width: 240px;
+        flex: 0 0 240px;
+    }
+}
+@media (max-width: 700px) {
+    .review-card, .review-slider {
+        min-width: 90vw;
+        max-width: 95vw;
+        flex: 0 0 95vw;
+    }
+    .review-slider {
+        gap: 0.5rem;
+    }
+    .reviews-table-section, .review-form-section {
+        padding: 1rem 0.5rem;
+    }
+} 

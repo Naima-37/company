@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get a Quote - Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
+    <style>
+        .quote-section {
+            background: linear-gradient(135deg, #6a7eab 0%, #8a4714 100%);
+            padding: 80px 0 60px 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            margin-top: 90px;
+        }
+        .quote-card {
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.10);
+            padding: 3rem;
+            backdrop-filter: blur(10px);
+           
+        }
+        .quote-title {
+            color: #b7660f;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .quote-subtitle {
+            color: #555;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .form-label {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        .form-control, .form-select {
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            padding: 12px 15px;
+            transition: all 0.3s ease;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: #b7660f;
+            box-shadow: 0 0 0 0.2rem rgba(183, 102, 15, 0.15);
+        }
+        .btn-quote {
+            background: linear-gradient(135deg, #b7660f 0%, #1d3b73 100%);
+            border: none;
+            border-radius: 10px;
+            padding: 12px 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-quote:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .country-flag {
+            font-size: 1.5rem;
+            margin-right: 0.5rem;
+            vertical-align: middle;
+        }
+        .input-group-text {
+            background: linear-gradient(135deg, #b7660f 0%, #2a4396 100%);
+            color: #fff;
+            border: none;
+            border-radius: 10px 0 0 10px;
+            font-weight: 600;
+        }
+        .file-label {
+            font-weight: 500;
+            color: #555;
+        }
+        .success-message {
+            display: none;
+            background: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            text-align: center;
+        }
+        .error-message {
+            display: none;
+            background: #f8d7da;
+            color: #721c24;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-top: 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+   <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo1.jpeg" alt="Tech Maria Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle" href="#" id="discoverDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-compass me-1"></i>Discover
+                        </a>
+                        <div class="dropdown-menu mega-menu p-4" aria-labelledby="discoverDropdown">
+                            <div class="row">
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Products</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="services.html">Services</a></li>
+                                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Company</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="about.html">About</a></li>
+                                        <li><a class="dropdown-item" href="company.html">Company Information</a></li>
+                                        <li><a class="dropdown-item" href="help-center.html">Help Center</a></li>
+                                        <li><a class="dropdown-item" href="career.html">Career</a></li>
+                                        <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Resources</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="blogs.html">Blog</a></li>
+                                        <li><a class="dropdown-item" href="customer-reviews.html">Customer Reviews</a></li>
+                                        <li><a class="dropdown-item" href="policy.html">Policy</a></li>
+                                        <li><a class="dropdown-item" href="documentation.html">Documentation</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12">
+                                    <div class="mega-menu-heading">Portfolio</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="project.html">Projects</a></li>
+                                        <li><a class="dropdown-item" href="client.html">Clients</a></li>
+                                        <li><a class="dropdown-item" href="showcase.html">Showcase</a></li>
+                                        <li><a class="dropdown-item" href="active-project.html">Active Projects</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a class="btn btn-primary" href="login.html">
+                        <i class="fas fa-sign-in-alt me-1"></i>Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="quote-card">
+                        <h1 class="quote-title">Request a Free Quote</h1>
+                        <p class="quote-subtitle">Share your project details and our team will get back to you with a custom quote.</p>
+                        <form id="quoteForm" enctype="multipart/form-data">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Name *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-4 mb-3">
+                                    <label for="country" class="form-label">Country *</label>
+                                    <select class="form-select" id="country" name="country" required></select>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <label for="state" class="form-label">State *</label>
+                                    <input type="text" class="form-control" id="state" name="state" required>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <label for="city" class="form-label">City *</label>
+                                    <input type="text" class="form-control" id="city" name="city" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="contactNumber" class="form-label">Contact Number *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text" id="countryCode"><span class="fi fi-pk country-flag"></span>+92</span>
+                                        <input type="tel" class="form-control" id="contactNumber" name="contactNumber" required placeholder="Enter your number">
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="project" class="form-label">Project *</label>
+                                    <select class="form-select" id="project" name="project" required>
+                                        <option value="">Select Project Type</option>
+                                        <option value="seo">SEO</option>
+                                        <option value="static">Static Website Development</option>
+                                        <option value="dynamic">Dynamic Website Development</option>
+                                        <option value="wordpress">WordPress Website Development</option>
+                                        <option value="ecommerce">E-Commerce Website</option>
+                                        <option value="mobile">Mobile App Development</option>
+                                        <option value="uiux">UI/UX Design</option>
+                                        <option value="cloud">Cloud Solutions</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="description" class="form-label">Project Description *</label>
+                                <textarea class="form-control" id="description" name="description" rows="4" required placeholder="Describe your project or requirements..."></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="file" class="form-label file-label">Attach File (optional)</label>
+                                <input type="file" class="form-control" id="file" name="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.zip,.rar">
+                            </div>
+                            <button type="submit" class="btn btn-quote text-white mt-2">
+                                <i class="fas fa-paper-plane me-2"></i>Submit Quote
+                            </button>
+                        </form>
+                        <div id="successMessage" class="success-message">
+                            <i class="fas fa-check-circle me-2"></i>
+                            Thank you! Your quote request has been submitted. We'll contact you soon.
+                        </div>
+                        <div id="errorMessage" class="error-message">
+                            <i class="fas fa-exclamation-circle me-2"></i>
+                            Sorry! There was an error submitting your request. Please try again.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Products</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Web Development</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Mobile Apps</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">SEO Services</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">UI/UX Design</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="company.html" class="text-light text-decoration-none">Company Information</a></li>
+                        <li><a href="help-center.html" class="text-light text-decoration-none">Help Center</a></li>
+                        <li><a href="career.html" class="text-light text-decoration-none">Career</a></li>
+                        <li><a href="faqs.html" class="text-light text-decoration-none">FAQs</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Portfolio</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="project.html" class="text-light text-decoration-none">Projects</a></li>
+                        <li><a href="client.html" class="text-light text-decoration-none">Clients</a></li>
+                        <li><a href="showcase.html" class="text-light text-decoration-none">Showcase</a></li>
+                        <li><a href="active-project.html" class="text-light text-decoration-none">Active Projects</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Contact Info</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope me-2"></i>info@Techmaria.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+92 300 1234567 (Pakistan)</p>
+                        <p><i class="fas fa-phone me-2"></i>+1 555 1234567 (USA)</p>
+                        <p><i class="fas fa-phone me-2"></i>+39 123 456789 (Italy)</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Lahore, Pakistan</p>
+                    </div>
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-messenger"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Techmaria. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="policy.html" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-light text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flag-icons/js/flag-icons.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+    // Country/flag/country code logic
+    const countries = [
+        { code: 'PK', name: 'Pakistan', dial: '+92' },
+        { code: 'IN', name: 'India', dial: '+91' },
+        { code: 'US', name: 'United States', dial: '+1' },
+        { code: 'GB', name: 'United Kingdom', dial: '+44' },
+        { code: 'IT', name: 'Italy', dial: '+39' },
+        { code: 'AE', name: 'UAE', dial: '+971' },
+        { code: 'CA', name: 'Canada', dial: '+1' },
+        { code: 'AU', name: 'Australia', dial: '+61' },
+        { code: 'DE', name: 'Germany', dial: '+49' },
+        { code: 'FR', name: 'France', dial: '+33' },
+        { code: 'SA', name: 'Saudi Arabia', dial: '+966' },
+        { code: 'TR', name: 'Turkey', dial: '+90' },
+        { code: 'BD', name: 'Bangladesh', dial: '+880' },
+        { code: 'AF', name: 'Afghanistan', dial: '+93' },
+        { code: 'CN', name: 'China', dial: '+86' },
+        { code: 'RU', name: 'Russia', dial: '+7' },
+        { code: 'ZA', name: 'South Africa', dial: '+27' },
+        { code: 'NG', name: 'Nigeria', dial: '+234' },
+        { code: 'BR', name: 'Brazil', dial: '+55' },
+        { code: 'MY', name: 'Malaysia', dial: '+60' },
+        { code: 'ID', name: 'Indonesia', dial: '+62' },
+        { code: 'SG', name: 'Singapore', dial: '+65' },
+        { code: 'JP', name: 'Japan', dial: '+81' },
+        { code: 'KR', name: 'South Korea', dial: '+82' },
+        { code: 'QA', name: 'Qatar', dial: '+974' },
+        { code: 'OM', name: 'Oman', dial: '+968' },
+        { code: 'KW', name: 'Kuwait', dial: '+965' },
+        { code: 'NZ', name: 'New Zealand', dial: '+64' },
+        { code: 'EG', name: 'Egypt', dial: '+20' },
+        { code: 'TH', name: 'Thailand', dial: '+66' },
+        { code: 'PH', name: 'Philippines', dial: '+63' },
+        { code: 'LK', name: 'Sri Lanka', dial: '+94' },
+        { code: 'NP', name: 'Nepal', dial: '+977' },
+        { code: 'IR', name: 'Iran', dial: '+98' },
+        { code: 'IQ', name: 'Iraq', dial: '+964' },
+        { code: 'UA', name: 'Ukraine', dial: '+380' },
+        { code: 'ES', name: 'Spain', dial: '+34' },
+        { code: 'SE', name: 'Sweden', dial: '+46' },
+        { code: 'NO', name: 'Norway', dial: '+47' },
+        { code: 'FI', name: 'Finland', dial: '+358' },
+        { code: 'DK', name: 'Denmark', dial: '+45' },
+        { code: 'PL', name: 'Poland', dial: '+48' },
+        { code: 'NL', name: 'Netherlands', dial: '+31' },
+        { code: 'BE', name: 'Belgium', dial: '+32' },
+        { code: 'CH', name: 'Switzerland', dial: '+41' },
+        { code: 'AT', name: 'Austria', dial: '+43' },
+        { code: 'GR', name: 'Greece', dial: '+30' },
+        { code: 'PT', name: 'Portugal', dial: '+351' },
+        { code: 'HU', name: 'Hungary', dial: '+36' },
+        { code: 'CZ', name: 'Czech Republic', dial: '+420' },
+        { code: 'RO', name: 'Romania', dial: '+40' },
+        { code: 'SK', name: 'Slovakia', dial: '+421' },
+        { code: 'BG', name: 'Bulgaria', dial: '+359' },
+        { code: 'HR', name: 'Croatia', dial: '+385' },
+        { code: 'SI', name: 'Slovenia', dial: '+386' },
+        { code: 'RS', name: 'Serbia', dial: '+381' },
+        { code: 'IL', name: 'Israel', dial: '+972' },
+        { code: 'MX', name: 'Mexico', dial: '+52' },
+        { code: 'AR', name: 'Argentina', dial: '+54' },
+        { code: 'CL', name: 'Chile', dial: '+56' },
+        { code: 'CO', name: 'Colombia', dial: '+57' },
+        { code: 'PE', name: 'Peru', dial: '+51' },
+        { code: 'VE', name: 'Venezuela', dial: '+58' },
+        { code: 'UY', name: 'Uruguay', dial: '+598' },
+        { code: 'EC', name: 'Ecuador', dial: '+593' },
+        { code: 'BO', name: 'Bolivia', dial: '+591' },
+        { code: 'PY', name: 'Paraguay', dial: '+595' },
+        { code: 'CR', name: 'Costa Rica', dial: '+506' },
+        { code: 'PA', name: 'Panama', dial: '+507' },
+        { code: 'GT', name: 'Guatemala', dial: '+502' },
+        { code: 'CU', name: 'Cuba', dial: '+53' },
+        { code: 'DO', name: 'Dominican Republic', dial: '+1' },
+        { code: 'JM', name: 'Jamaica', dial: '+1' },
+        { code: 'TT', name: 'Trinidad and Tobago', dial: '+1' },
+        { code: 'BS', name: 'Bahamas', dial: '+1' },
+        { code: 'BB', name: 'Barbados', dial: '+1' },
+        { code: 'AG', name: 'Antigua and Barbuda', dial: '+1' },
+        { code: 'DM', name: 'Dominica', dial: '+1' },
+        { code: 'GD', name: 'Grenada', dial: '+1' },
+        { code: 'KN', name: 'Saint Kitts and Nevis', dial: '+1' },
+        { code: 'LC', name: 'Saint Lucia', dial: '+1' },
+        { code: 'VC', name: 'Saint Vincent and the Grenadines', dial: '+1' },
+        { code: 'SR', name: 'Suriname', dial: '+597' },
+        { code: 'GY', name: 'Guyana', dial: '+592' },
+        { code: 'BZ', name: 'Belize', dial: '+501' },
+        { code: 'SV', name: 'El Salvador', dial: '+503' },
+        { code: 'HN', name: 'Honduras', dial: '+504' },
+        { code: 'NI', name: 'Nicaragua', dial: '+505' },
+        { code: 'GT', name: 'Guatemala', dial: '+502' },
+        { code: 'BO', name: 'Bolivia', dial: '+591' },
+        { code: 'PY', name: 'Paraguay', dial: '+595' },
+        { code: 'UY', name: 'Uruguay', dial: '+598' },
+        { code: 'EC', name: 'Ecuador', dial: '+593' },
+        { code: 'PE', name: 'Peru', dial: '+51' },
+        { code: 'VE', name: 'Venezuela', dial: '+58' },
+        { code: 'CO', name: 'Colombia', dial: '+57' },
+        { code: 'CL', name: 'Chile', dial: '+56' },
+        { code: 'AR', name: 'Argentina', dial: '+54' },
+        { code: 'BR', name: 'Brazil', dial: '+55' },
+    ];
+    const countrySelect = document.getElementById('country');
+    const countryCodeSpan = document.getElementById('countryCode');
+    function updateCountryOptions() {
+        countrySelect.innerHTML = countries.map(c => `<option value="${c.code}" data-dial="${c.dial}">${c.name}</option>`).join('');
+        countrySelect.value = 'PK';
+        updateCountryCode();
+    }
+    function updateCountryCode() {
+        const selected = countries.find(c => c.code === countrySelect.value);
+        if (selected) {
+            countryCodeSpan.innerHTML = `<span class="fi fi-${selected.code.toLowerCase()} country-flag"></span>${selected.dial}`;
+        }
+    }
+    countrySelect.addEventListener('change', updateCountryCode);
+    updateCountryOptions();
+
+    // Form submission
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+        const data = Object.fromEntries(formData);
+        // Add country code to contact number
+        const selected = countries.find(c => c.code === countrySelect.value);
+        data.contactNumber = (selected ? selected.dial : '') + ' ' + data.contactNumber;
+        // File info
+        if (formData.get('file') && formData.get('file').name) {
+            data.fileName = formData.get('file').name;
+        }
+        // Show loading state
+        const submitBtn = this.querySelector('button[type="submit"]');
+        const originalText = submitBtn.innerHTML;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Submitting...';
+        submitBtn.disabled = true;
+        setTimeout(() => {
+            document.getElementById('successMessage').style.display = 'block';
+            document.getElementById('errorMessage').style.display = 'none';
+            this.reset();
+            updateCountryOptions();
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+            setTimeout(() => {
+                document.getElementById('successMessage').style.display = 'none';
+            }, 5000);
+            // Log for admin panel
+            console.log('Quote Form Submission:', data);
+        }, 2000);
+    });
+    // Validation
+    document.querySelectorAll('#quoteForm input, #quoteForm textarea, #quoteForm select').forEach(field => {
+        field.addEventListener('blur', function() {
+            if (this.hasAttribute('required') && !this.value.trim()) {
+                this.classList.add('is-invalid');
+            } else {
+                this.classList.remove('is-invalid');
+            }
+        });
+        field.addEventListener('input', function() {
+            if (this.classList.contains('is-invalid') && this.value.trim()) {
+                this.classList.remove('is-invalid');
+            }
+        });
+    });
+    </script>
+</body>
+</html> 

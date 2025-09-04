@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Details - Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .service-details-header {
+            background: linear-gradient(135deg, #1d3b73 0%, #b7660f 100%);
+            color: #fff;
+            padding: 100px 0 60px 0;
+            text-align: center;
+        }
+        .service-details-header h1 {
+            font-weight: 700;
+            font-size: 3.5rem;
+        }
+        .service-details-section {
+            padding: 60px 0;
+        }
+        .service-image {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .service-content h2 {
+            font-weight: 700;
+            color: #1d3b73;
+            margin-bottom: 20px;
+        }
+        .service-content p {
+            color: #555;
+            line-height: 1.8;
+        }
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 30px;
+        }
+        .features-list li {
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .features-list .icon {
+            color: #28a745;
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+        .cta-section {
+            background-color: #e9ecef;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .cta-section h3 {
+            font-weight: 700;
+            color: #1d3b73;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo1.jpeg" alt="Tech Maria Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle" href="#" id="discoverDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-compass me-1"></i>Discover
+                        </a>
+                        <div class="dropdown-menu mega-menu p-4" aria-labelledby="discoverDropdown">
+                            <div class="row">
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Products</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="services.html">Services</a></li>
+                                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Company</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="about.html">About</a></li>
+                                        <li><a class="dropdown-item" href="company.html">Company Information</a></li>
+                                        <li><a class="dropdown-item" href="help-center.html">Help Center</a></li>
+                                        <li><a class="dropdown-item" href="career.html">Career</a></li>
+                                        <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Resources</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="blogs.html">Blog</a></li>
+                                        <li><a class="dropdown-item" href="customer-reviews.html">Customer Reviews</a></li>
+                                        <li><a class="dropdown-item" href="policy.html">Policy</a></li>
+                                        <li><a class="dropdown-item" href="documentation.html">Documentation</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12">
+                                    <div class="mega-menu-heading">Portfolio</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="project.html">Projects</a></li>
+                                        <li><a class="dropdown-item" href="client.html">Clients</a></li>
+                                        <li><a class="dropdown-item" href="showcase.html">Showcase</a></li>
+                                        <li><a class="dropdown-item" href="active-project.html">Active Projects</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a class="btn btn-primary" href="login.html">
+                        <i class="fas fa-sign-in-alt me-1"></i>Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Service Details Header -->
+    <header class="service-details-header">
+        <div class="container">
+            <h1 id="service-title">Custom Web Apps</h1>
+            <p class="lead" id="service-subtitle">Tailored web applications for your unique business processes.</p>
+        </div>
+    </header>
+
+    <!-- Service Details Section -->
+    <section class="service-details-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="E-Commerce Redesign.webp" alt="Service Image" class="service-image" id="service-image">
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-content">
+                        <h2 id="service-description-title">Detailed Information</h2>
+                        <p id="service-description">
+                            Our custom web application development service is designed to provide solutions that are perfectly aligned with your unique business objectives. We focus on creating high-performance, scalable, and secure web applications that can handle complex business logic. From initial concept and planning to development, deployment, and maintenance, our team works closely with you to ensure the final product not only meets but exceeds your expectations. We leverage modern technologies and agile methodologies to deliver robust and efficient applications.
+                        </p>
+                        <ul class="features-list" id="service-features">
+                            <li><span class="icon"><i class="fas fa-check-circle"></i></span> Scalable Architecture</li>
+                            <li><span class="icon"><i class="fas fa-check-circle"></i></span> Responsive & Mobile-First Design</li>
+                            <li><span class="icon"><i class="fas fa-check-circle"></i></span> Secure & Reliable Codebase</li>
+                            <li><span class="icon"><i class="fas fa-check-circle"></i></span> Third-Party API Integration</li>
+                            <li><span class="icon"><i class="fas fa-check-circle"></i></span> Ongoing Support & Maintenance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h3>Ready to build your custom application?</h3>
+            <a href="quote.html" class="btn btn-primary btn-lg">
+                <i class="fas fa-paper-plane me-2"></i>Request a Quote
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <!-- Footer content will be same as other pages -->
+            <div class="row g-4">
+                 <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Products</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Web Development</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Mobile Apps</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">SEO Services</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">UI/UX Design</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                         <li><a href="company.html" class="text-light text-decoration-none">Company Information</a></li>
+                        <li><a href="help-center.html" class="text-light text-decoration-none">Help Center</a></li>
+                        <li><a href="career.html" class="text-light text-decoration-none">Career</a></li>
+                        <li><a href="faqs.html" class="text-light text-decoration-none">FAQs</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Portfolio</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="project.html" class="text-light text-decoration-none">Projects</a></li>
+                        <li><a href="client.html" class="text-light text-decoration-none">Clients</a></li>
+                        <li><a href="showcase.html" class="text-light text-decoration-none">Showcase</a></li>
+                        <li><a href="active-project.html" class="text-light text-decoration-none">Active Projects</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Contact Info</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope me-2"></i>info@Techmaria.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+92 300 1234567 (Pakistan)</p>
+                        <p><i class="fas fa-phone me-2"></i>+1 555 1234567 (USA)</p>
+                        <p><i class="fas fa-phone me-2"></i>+39 123 456789 (Italy)</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Lahore, Pakistan</p>
+                    </div>
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-messenger"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Techmaria. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="policy.html" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-light text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 

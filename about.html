@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            /* --secondary: #10b981; */
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --light-gray: #e2e8f0;
+            
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: #f1f5f9;
+        }
+        /* Dark Theme Variables */
+[data-theme="dark"] {
+    --dark-bg: #ffffff;
+    --light-bg: #1a1a1a;
+    --text-dark: #ffffff;
+    --text-light: #333333;
+    --text-muted: #adb5bd;
+    --border-color: #495057;
+    background-color: #181a1b !important;
+    color: #f8fafc !important;
+}
+       
+        
+        /* Banner */
+        .banner {
+            height: 500px;
+            background: linear-gradient(rgba(64, 65, 65, 0.8), rgba(34, 36, 38, 0.8)), url('about.jfif') center/cover;
+            display: flex;
+            align-items: center;
+        }
+        
+        .banner-content {
+            max-width: 800px;
+        }
+        
+        .banner h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        /* Typography */
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark);
+            display: inline-block;
+            padding-bottom: 1rem;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--primary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        /* Company Details */
+        .detail-card {
+            text-align: center;
+            padding: 1.5rem;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: white;
+            height: 100%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .detail-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .detail-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .detail-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-dark);
+        }
+        
+        /* Vision & Mission */
+        .vision, .mission {
+            padding: 2rem;
+            border-radius: 8px;
+            background: linear-gradient(to right bottom, #f0f9ff, #e0f2fe);
+            height: 100%;
+        }
+        
+        .vision h3, .mission h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+        
+        .vision h3 i, .mission h3 i {
+            margin-right: 0.8rem;
+        }
+        
+        /* Core Values */
+        .value-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .value-icon {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 3rem;
+        }
+        
+        .value-content {
+            padding: 2rem;
+        }
+        
+        .value-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        /* Our Story */
+        .our-story {
+            background-color: white;
+            border-radius: 10px;
+            padding: 3rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .story-content {
+            position: relative;
+            max-height: 300px;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        
+        .story-content.expanded {
+            max-height: none;
+        }
+        
+        .story-content::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: linear-gradient(to top, white, transparent);
+            pointer-events: none;
+            opacity: 1;
+            transition: opacity 0.3s;
+        }
+        
+        .story-content.expanded::after {
+            opacity: 0;
+        }
+        
+        .story-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            color: var(--gray);
+        }
+        
+        .learn-more {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .learn-more:hover {
+            background: var(--primary-dark);
+        }
+        
+        /* Legal Information */
+        .legal-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-left: 4px solid var(--primary);
+            height: 100%;
+        }
+        
+        .legal-card h3 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        /* Our Leaders & Team */
+        .leader-card, .team-member {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            position: relative;
+            height: 100%;
+        }
+        
+        .leader-card:hover, .team-member:hover {
+            transform: translateY(-10px);
+        }
+        
+        .member-img {
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .member-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .leader-card:hover .member-img img, 
+        .team-member:hover .member-img img {
+            transform: scale(1.1);
+        }
+        
+        .hobbies-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(37, 99, 235, 0.9);
+            color: white;
+            padding: 1.5rem;
+            transform: translateY(100%);
+            transition: transform 0.3s;
+        }
+        
+        .leader-card:hover .hobbies-overlay,
+        .team-member:hover .hobbies-overlay {
+            transform: translateY(0);
+        }
+        
+        .hobbies-overlay h4 {
+            margin-bottom: 0.5rem;
+        }
+        
+        .member-info {
+            padding: 1.5rem;
+        }
+        
+        .member-info h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .member-info .position {
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        
+        .member-info .emp-id {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* Team Filter */
+        .team-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            background: white;
+            border: 2px solid var(--light-gray);
+            padding: 0.7rem 1.5rem;
+            margin: 0.5rem;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        .team-filter.extra {
+            margin: 2rem 0;
+        }
+        
+        .team-member .team-filter.extra {
+            margin-top: 1rem;
+        }
+        
+    </style>
+       
+</head>
+<body class="light-theme">
+     <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo1.jpeg" alt="Tech Maria Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle" href="#" id="discoverDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-compass me-1"></i>Discover
+                        </a>
+                        <div class="dropdown-menu mega-menu p-4" aria-labelledby="discoverDropdown">
+                            <div class="row">
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Products</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="services.html">Services</a></li>
+                                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Company</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="about.html">About</a></li>
+                                        <li><a class="dropdown-item" href="company.html">Company Information</a></li>
+                                        <li><a class="dropdown-item" href="help-center.html">Help Center</a></li>
+                                        <li><a class="dropdown-item" href="career.html">Career</a></li>
+                                        <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Resources</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="blogs.html">Blog</a></li>
+                                        <li><a class="dropdown-item" href="customer-reviews.html">Customer Reviews</a></li>
+                                        <li><a class="dropdown-item" href="policy.html">Policy</a></li>
+                                        <li><a class="dropdown-item" href="documentation.html">Documentation</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12">
+                                    <div class="mega-menu-heading">Portfolio</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="project.html">Projects</a></li>
+                                        <li><a class="dropdown-item" href="client.html">Clients</a></li>
+                                        <li><a class="dropdown-item" href="showcase.html">Showcase</a></li>
+                                        <li><a class="dropdown-item" href="active-project.html">Active Projects</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a class="btn btn-primary" href="login.html">
+                        <i class="fas fa-sign-in-alt me-1"></i>Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     <!-- Banner -->
+    <section class="banner">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="banner-content">
+                        <h1 class="text-white">About Our Company</h1>
+                        <p class="text-white fs-5">Driving innovation and excellence since our inception. Discover our journey, values, and the people behind our success.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Details -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-title">
+                        <h2>Company Details</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-3">
+                    <div class="detail-card">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h3>Established</h3>
+                        <p>2005</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="detail-card">
+                        <i class="fas fa-building"></i>
+                        <h3>Departments</h3>
+                        <p>12 Departments</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="detail-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Team Members</h3>
+                        <p>250+ Professionals</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="detail-card">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>Global Offices</h3>
+                        <p>18 Countries</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="detail-card">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3>Projects</h3>
+                        <p>850+ Completed</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="detail-card">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Clients</h3>
+                        <p>500+ Satisfied Clients</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="detail-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Active Clients</h3>
+                        <p>380+ Active Partnerships</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-title">
+                        <h2>Vision & Mission</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="vision">
+                        <h3><i class="fas fa-eye"></i> Our Vision</h3>
+                        <p>To become the global leader in innovative solutions that transform industries and improve lives. We envision a future where technology and human ingenuity combine to solve the world's most pressing challenges.</p>
+                        <p>By 2030, we aim to be recognized as the most trusted partner for digital transformation across all sectors we serve.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="mission">
+                        <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                        <p>To empower organizations through cutting-edge technology solutions and exceptional service. We commit to delivering value, fostering innovation, and building lasting relationships with our clients and partners.</p>
+                        <p>We strive to create an environment where our team can thrive, innovate, and make meaningful contributions to our clients' success.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-title">
+                        <h2>Core Values</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="value-content">
+                            <h3>Innovation</h3>
+                            <p>We constantly push boundaries and explore new possibilities to deliver groundbreaking solutions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <div class="value-content">
+                            <h3>Integrity</h3>
+                            <p>We build trust through transparency, honesty, and ethical business practices in all relationships.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="value-content">
+                            <h3>Collaboration</h3>
+                            <p>We believe in the power of teamwork and partnerships to achieve extraordinary results.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="value-content">
+                            <h3>Excellence</h3>
+                            <p>We pursue the highest standards in everything we do, continuously improving our work.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-title">
+                        <h2>Our Story</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="our-story">
+                        <div class="story-content" id="storyContent">
+                            <p>Founded in 2005 by tech visionary Sarah Johnson, our company began as a small startup in a garage with just three employees and a bold idea: to revolutionize how businesses leverage technology. Our first product, an innovative data analytics platform, quickly gained traction in the financial sector.</p>
+                            
+                            <p>By 2010, we had grown to 50 employees and secured our first round of venture funding. This allowed us to expand our product offerings and establish our headquarters in San Francisco. Our breakthrough came in 2013 with the launch of our cloud-based enterprise solution, which transformed how companies managed their operations.</p>
+                            
+                            <p>The mid-2010s marked our international expansion. We opened offices in London, Singapore, and Berlin, adapting our solutions to diverse markets. Our commitment to research and development led to the creation of our AI-powered platform in 2017, setting new industry standards.</p>
+                            
+                            <p>In 2020, despite global challenges, we pivoted to support remote work solutions, helping thousands of businesses transition seamlessly. This period saw our most rapid growth, with employee numbers doubling and client satisfaction reaching record highs.</p>
+                            
+                            <p>Today, with over 250 employees across 18 countries, we continue to innovate while staying true to our founding principles. Our journey has been marked by resilience, innovation, and an unwavering commitment to our clients' success.</p>
+                            
+                            <p>Looking ahead, we're investing in sustainable technology solutions and expanding our presence in emerging markets. Our story continues to unfold as we embrace new challenges and opportunities in an ever-evolving technological landscape.</p>
+                        </div>
+                        <button class="learn-more" id="learnMoreBtn">Read Full Story</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legal Information -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-title">
+                        <h2>Legal Information</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="legal-card">
+                        <h3>Company Registration</h3>
+                        <p>Registered Name: CompanyName Inc.</p>
+                        <p>Registration Number: CN-2005-789456</p>
+                        <p>Jurisdiction: Delaware, USA</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="legal-card">
+                        <h3>Tax Information</h3>
+                        <p>Tax ID: 98-7654321</p>
+                        <p>VAT Number: US 123 4567 89</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="legal-card">
+                        <h3>Compliance</h3>
+                        <p>GDPR Compliant</p>
+                        <p>ISO 27001 Certified</p>
+                        <p>PCI DSS Level 1 Service Provider</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Leaders -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-title">
+                        <h2>Our Leaders</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="leader-card">
+                        <div class="member-img">
+                            <img src="Sarah.avif" alt="Sarah Johnson">
+                            <div class="hobbies-overlay">
+                                <h4>Hobbies & Interests</h4>
+                                <p>Mountain climbing, Vintage book collecting, Piano</p>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Sarah Johnson</h3>
+                            <span class="position">CEO & Founder</span>
+                            <span class="emp-id">EMP-ID: CN001</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="leader-card">
+                        <div class="member-img">
+                            <img src="Michael.avif" alt="Michael Chen">
+                            <div class="hobbies-overlay">
+                                <h4>Hobbies & Interests</h4>
+                                <p>Chess, Photography, Craft beer brewing</p>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Michael Chen</h3>
+                            <span class="position">CTO</span>
+                            <span class="emp-id">EMP-ID: CN002</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mx-md-auto">
+                    <div class="leader-card">
+                        <div class="member-img">
+                            <img src="Emma.avif" alt="Emma Rodriguez">
+                            <div class="hobbies-overlay">
+                                <h4>Hobbies & Interests</h4>
+                                <p>Sailing, French cuisine, Documentary filmmaking</p>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Emma Rodriguez</h3>
+                            <span class="position">CFO</span>
+                            <span class="emp-id">EMP-ID: CN003</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-title">
+                        <h2>Our Team</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="team-filter">
+                        <button class="filter-btn active" data-filter="all">All Departments</button>
+                        <button class="filter-btn" data-filter="development">Development</button>
+                        <button class="filter-btn" data-filter="design">Design</button>
+                        <button class="filter-btn" data-filter="marketing">Marketing</button>
+                        <button class="filter-btn" data-filter="support">Support</button>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 team-members-row">
+                <div class="col-md-6 col-lg-3" data-department="development">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="Senior Developer.avif" alt="Alex Turner">
+                            <div class="hobbies-overlay">
+                                <h4>Hobbies & Interests</h4>
+                                <p>Open-source contributions, Hiking, Board games</p>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Alex Turner</h3>
+                            <span class="position">Senior Developer</span>
+                            <span class="emp-id">EMP-ID: CN101</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-department="design">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="Designer.avif" alt="Sophie Williams">
+                            <div class="hobbies-overlay">
+                                <h4>Hobbies & Interests</h4>
+                                <p>Watercolor painting, Urban gardening, Jazz music</p>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Sophie Williams</h3>
+                            <span class="position">Lead UX Designer</span>
+                            <span class="emp-id">EMP-ID: CN205</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-department="marketing">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="Marketing.avif" alt="James Wilson">
+                            <div class="hobbies-overlay">
+                                <h4>Hobbies & Interests</h4>
+                                <p>Podcasting, Stand-up comedy, Craft cocktails</p>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>James Wilson</h3>
+                            <span class="position">Marketing Director</span>
+                            <span class="emp-id">EMP-ID: CN312</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-department="support">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="Support Manager.avif" alt="Priya Patel">
+                            <div class="hobbies-overlay">
+                                <h4>Hobbies & Interests</h4>
+                                <p>Yoga, Baking, Learning languages</p>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Priya Patel</h3>
+                            <span class="position">Support Manager</span>
+                            <span class="emp-id">EMP-ID: CN418</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Products</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Web Development</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Mobile Apps</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">SEO Services</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">UI/UX Design</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="company.html" class="text-light text-decoration-none">Company Information</a></li>
+                        <li><a href="help-center.html" class="text-light text-decoration-none">Help Center</a></li>
+                        <li><a href="career.html" class="text-light text-decoration-none">Career</a></li>
+                        <li><a href="faqs.html" class="text-light text-decoration-none">FAQs</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Portfolio</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Projects</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Clients</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Showcase</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Active Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Contact Info</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope me-2"></i>info@Techmaria.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+92 300 1234567 (Pakistan)</p>
+                        <p><i class="fas fa-phone me-2"></i>+1 555 1234567 (USA)</p>
+                        <p><i class="fas fa-phone me-2"></i>+39 123 456789 (Italy)</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Lahore, Pakistan</p>
+                    </div>
+                    
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-threads"></i></a> -->
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-messenger"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-fiverr"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-upwork"></i></a> -->
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Techmaria. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-light text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FontAwesome & Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Our Story expand/collapse functionality
+        const storyContent = document.getElementById('storyContent');
+        const learnMoreBtn = document.getElementById('learnMoreBtn');
+        
+        learnMoreBtn.addEventListener('click', function() {
+            storyContent.classList.toggle('expanded');
+            learnMoreBtn.textContent = storyContent.classList.contains('expanded') ? 'Show Less' : 'Read Full Story';
+        });
+        
+        // --- Filter Bar HTML as a function ---
+        function getFilterBarHTML(activeFilter) {
+            return `
+            <div class="team-filter">
+                <button class="filter-btn${activeFilter === 'all' ? ' active' : ''}" data-filter="all">All Departments</button>
+                <button class="filter-btn${activeFilter === 'development' ? ' active' : ''}" data-filter="development">Development</button>
+                <button class="filter-btn${activeFilter === 'design' ? ' active' : ''}" data-filter="design">Design</button>
+                <button class="filter-btn${activeFilter === 'marketing' ? ' active' : ''}" data-filter="marketing">Marketing</button>
+                <button class="filter-btn${activeFilter === 'support' ? ' active' : ''}" data-filter="support">Support</button>
+            </div>
+            `;
+        }
+
+        // --- Team Filter Functionality ---
+        const filterBtns = document.querySelectorAll('.team-filter .filter-btn');
+        const teamMembers = document.querySelectorAll('.team-member');
+
+        function handleFilterClick(filter) {
+            // Update active button (main bar)
+            document.querySelectorAll('.team-filter .filter-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.team-filter .filter-btn[data-filter="' + filter + '"]').forEach(b => b.classList.add('active'));
+
+            // Filter team members
+            teamMembers.forEach(member => {
+                if (filter === 'all' || member.parentElement.getAttribute('data-department') === filter) {
+                    member.parentElement.style.display = 'block';
+                } else {
+                    member.parentElement.style.display = 'none';
+                }
+            });
+        }
+
+        // Attach event listeners to main filter bar
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => handleFilterClick(btn.getAttribute('data-filter')));
+        });
+
+        // On page load, show all
+        handleFilterClick('all');
+    </script>
+</body>
+</html> 

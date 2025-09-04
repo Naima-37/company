@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="career.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo1.jpeg" alt="Tech Maria Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle" href="#" id="discoverDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-compass me-1"></i>Discover
+                        </a>
+                        <div class="dropdown-menu mega-menu p-4" aria-labelledby="discoverDropdown">
+                            <div class="row">
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Products</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="services.html">Services</a></li>
+                                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Company</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="about.html">About</a></li>
+                                        <li><a class="dropdown-item" href="company.html">Company Information</a></li>
+                                        <li><a class="dropdown-item" href="help-center.html">Help Center</a></li>
+                                        <li><a class="dropdown-item" href="career.html">Career</a></li>
+                                        <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Resources</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="blogs.html">Blog</a></li>
+                                        <li><a class="dropdown-item" href="customer-reviews.html">Customer Reviews</a></li>
+                                        <li><a class="dropdown-item" href="policy.html">Policy</a></li>
+                                        <li><a class="dropdown-item" href="documentation.html">Documentation</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12">
+                                    <div class="mega-menu-heading">Portfolio</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="project.html">Projects</a></li>
+                                        <li><a class="dropdown-item" href="client.html">Clients</a></li>
+                                        <li><a class="dropdown-item" href="showcase.html">Showcase</a></li>
+                                        <li><a class="dropdown-item" href="active-project.html">Active Projects</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a class="btn btn-primary" href="login.html">
+                        <i class="fas fa-sign-in-alt me-1"></i>Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Career Hero Section -->
+    <section class="career-hero py-5">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-primary mb-4">Join Our Team</h1>
+                    <h2 class="h3 text-secondary mb-3">Build the Future with <span>Tech Maria</span></h2>
+                    <p class="lead mb-4">We're looking for passionate individuals who want to make a difference in the tech world. Join us in creating innovative solutions that transform businesses.</p>
+                    <div class="career-stats d-flex gap-4 mb-4">
+                        <div class="stat-item">
+                            <h3 class="text-primary mb-0">25+</h3>
+                            <small class="text-muted">Open Positions</small>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="text-primary mb-0">50+</h3>
+                            <small class="text-muted">Team Members</small>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="text-primary mb-0">15+</h3>
+                            <small class="text-muted">Countries</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="banner.avif" alt="Career Opportunities" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Search Section -->
+    <section class="job-search-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-primary">Find Your Perfect Role</h2>
+                <p class="lead text-muted">Search through our available positions and find the opportunity that matches your skills and aspirations.</p>
+            </div>
+            
+            <!-- Search and Filter -->
+            <div class="search-filter-container mb-5">
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fas fa-search"></i></span>
+                            <input type="text" class="form-control" id="jobSearch" placeholder="Search jobs, keywords, or skills...">
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <select class="form-select" id="locationFilter">
+                            <option value="">All Locations</option>
+                            <option value="Lahore">Lahore, Pakistan</option>
+                            <option value="Karachi">Karachi, Pakistan</option>
+                            <option value="Islamabad">Islamabad, Pakistan</option>
+                            <option value="Remote">Remote</option>
+                            <option value="USA">USA</option>
+                            <option value="Italy">Italy</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <select class="form-select" id="departmentFilter">
+                            <option value="">All Departments</option>
+                            <option value="Development">Development</option>
+                            <option value="Design">Design</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="Sales">Sales</option>
+                            <option value="Support">Support</option>
+                            <option value="Management">Management</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <button class="btn btn-primary w-100" id="searchBtn">
+                            <i class="fas fa-search me-1"></i>Search
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job Count -->
+            <div class="job-count mb-4">
+                <h5 class="text-muted">Showing <span id="jobCount">25</span> available positions</h5>
+            </div>
+
+            <!-- Job Cards -->
+            <div class="row g-4" id="jobCards">
+                <!-- Job Card 1 -->
+                <div class="col-lg-6 col-xl-4 job-card" data-department="Development" data-location="Lahore">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="job-icon me-3">
+                                    <i class="fas fa-code text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="card-title fw-bold mb-1">Senior Full-Stack Developer</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i>Lahore, Pakistan</p>
+                                    <div class="job-tags mb-3">
+                                        <span class="badge bg-primary me-1">React</span>
+                                        <span class="badge bg-primary me-1">Node.js</span>
+                                        <span class="badge bg-primary me-1">MongoDB</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="card-text text-muted mb-3">We're looking for an experienced Full-Stack Developer to join our development team. You'll be responsible for building scalable web applications and working with cutting-edge technologies.</p>
+                            <div class="job-details mb-3">
+                                <div class="row text-muted small">
+                                    <div class="col-6"><i class="fas fa-clock me-1"></i>Full-time</div>
+                                    <div class="col-6"><i class="fas fa-dollar-sign me-1"></i>$3K - $5K</div>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button class="btn btn-outline-primary btn-sm" onclick="showJobDetails(1)">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyForJob(1)">
+                                    <i class="fas fa-paper-plane me-1"></i>Apply Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="col-lg-6 col-xl-4 job-card" data-department="Design" data-location="Remote">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="job-icon me-3">
+                                    <i class="fas fa-palette text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="card-title fw-bold mb-1">UI/UX Designer</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i>Remote</p>
+                                    <div class="job-tags mb-3">
+                                        <span class="badge bg-primary me-1">Figma</span>
+                                        <span class="badge bg-primary me-1">Adobe XD</span>
+                                        <span class="badge bg-primary me-1">Sketch</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="card-text text-muted mb-3">Join our design team to create beautiful and intuitive user experiences. You'll work on web and mobile applications, collaborating with developers and product managers.</p>
+                            <div class="job-details mb-3">
+                                <div class="row text-muted small">
+                                    <div class="col-6"><i class="fas fa-clock me-1"></i>Full-time</div>
+                                    <div class="col-6"><i class="fas fa-dollar-sign me-1"></i>$2.5K - $4K</div>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button class="btn btn-outline-primary btn-sm" onclick="showJobDetails(2)">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyForJob(2)">
+                                    <i class="fas fa-paper-plane me-1"></i>Apply Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="col-lg-6 col-xl-4 job-card" data-department="Marketing" data-location="Karachi">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="job-icon me-3">
+                                    <i class="fas fa-bullhorn text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="card-title fw-bold mb-1">Digital Marketing Specialist</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i>Karachi, Pakistan</p>
+                                    <div class="job-tags mb-3">
+                                        <span class="badge bg-primary me-1">SEO</span>
+                                        <span class="badge bg-primary me-1">Google Ads</span>
+                                        <span class="badge bg-primary me-1">Social Media</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="card-text text-muted mb-3">Drive our digital marketing initiatives and help grow our online presence. You'll manage campaigns, analyze performance, and develop marketing strategies.</p>
+                            <div class="job-details mb-3">
+                                <div class="row text-muted small">
+                                    <div class="col-6"><i class="fas fa-clock me-1"></i>Full-time</div>
+                                    <div class="col-6"><i class="fas fa-dollar-sign me-1"></i>$2K - $3.5K</div>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button class="btn btn-outline-primary btn-sm" onclick="showJobDetails(3)">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyForJob(3)">
+                                    <i class="fas fa-paper-plane me-1"></i>Apply Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="col-lg-6 col-xl-4 job-card" data-department="Development" data-location="Remote">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="job-icon me-3">
+                                    <i class="fas fa-mobile-alt text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="card-title fw-bold mb-1">Mobile App Developer</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i>Remote</p>
+                                    <div class="job-tags mb-3">
+                                        <span class="badge bg-primary me-1">React Native</span>
+                                        <span class="badge bg-primary me-1">Flutter</span>
+                                        <span class="badge bg-primary me-1">iOS/Android</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="card-text text-muted mb-3">Create amazing mobile experiences for iOS and Android platforms. You'll work on cross-platform development using React Native and Flutter.</p>
+                            <div class="job-details mb-3">
+                                <div class="row text-muted small">
+                                    <div class="col-6"><i class="fas fa-clock me-1"></i>Full-time</div>
+                                    <div class="col-6"><i class="fas fa-dollar-sign me-1"></i>$3K - $5K</div>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button class="btn btn-outline-primary btn-sm" onclick="showJobDetails(4)">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyForJob(4)">
+                                    <i class="fas fa-paper-plane me-1"></i>Apply Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 5 -->
+                <div class="col-lg-6 col-xl-4 job-card" data-department="Sales" data-location="Islamabad">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="job-icon me-3">
+                                    <i class="fas fa-chart-line text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="card-title fw-bold mb-1">Sales Manager</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i>Islamabad, Pakistan</p>
+                                    <div class="job-tags mb-3">
+                                        <span class="badge bg-primary me-1">B2B Sales</span>
+                                        <span class="badge bg-primary me-1">CRM</span>
+                                        <span class="badge bg-primary me-1">Leadership</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="card-text text-muted mb-3">Lead our sales team and drive revenue growth. You'll manage client relationships, develop sales strategies, and mentor junior sales representatives.</p>
+                            <div class="job-details mb-3">
+                                <div class="row text-muted small">
+                                    <div class="col-6"><i class="fas fa-clock me-1"></i>Full-time</div>
+                                    <div class="col-6"><i class="fas fa-dollar-sign me-1"></i>$4K - $6K</div>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button class="btn btn-outline-primary btn-sm" onclick="showJobDetails(5)">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyForJob(5)">
+                                    <i class="fas fa-paper-plane me-1"></i>Apply Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Job Card 6 -->
+                <div class="col-lg-6 col-xl-4 job-card" data-department="Support" data-location="Remote">
+                    <div class="card h-100 border-0 shadow-sm hover-lift">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="job-icon me-3">
+                                    <i class="fas fa-headset text-primary"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h5 class="card-title fw-bold mb-1">Technical Support Specialist</h5>
+                                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i>Remote</p>
+                                    <div class="job-tags mb-3">
+                                        <span class="badge bg-primary me-1">Customer Service</span>
+                                        <span class="badge bg-primary me-1">Technical</span>
+                                        <span class="badge bg-primary me-1">Problem Solving</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="card-text text-muted mb-3">Provide excellent technical support to our clients. You'll troubleshoot issues, answer questions, and ensure customer satisfaction.</p>
+                            <div class="job-details mb-3">
+                                <div class="row text-muted small">
+                                    <div class="col-6"><i class="fas fa-clock me-1"></i>Full-time</div>
+                                    <div class="col-6"><i class="fas fa-dollar-sign me-1"></i>$1.5K - $2.5K</div>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button class="btn btn-outline-primary btn-sm" onclick="showJobDetails(6)">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-primary btn-sm" onclick="applyForJob(6)">
+                                    <i class="fas fa-paper-plane me-1"></i>Apply Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary btn-lg" id="loadMoreBtn">
+                    <i class="fas fa-plus me-2"></i>Load More Jobs
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Join Us Section -->
+    <section class="why-join-us py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-primary">Why Join Tech Maria?</h2>
+                <p class="lead text-muted">Discover what makes us a great place to work and grow your career.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon mb-3">
+                            <i class="fas fa-graduation-cap text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Learning & Development</h5>
+                        <p class="text-muted">Continuous learning opportunities, training programs, and career advancement paths.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon mb-3">
+                            <i class="fas fa-users text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Great Team Culture</h5>
+                        <p class="text-muted">Collaborative environment with supportive colleagues and inclusive workplace culture.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon mb-3">
+                            <i class="fas fa-home text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Flexible Work Options</h5>
+                        <p class="text-muted">Remote work opportunities, flexible hours, and work-life balance initiatives.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon mb-3">
+                            <i class="fas fa-medal text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Competitive Benefits</h5>
+                        <p class="text-muted">Health insurance, paid time off, performance bonuses, and other great benefits.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon mb-3">
+                            <i class="fas fa-rocket text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Innovation Focus</h5>
+                        <p class="text-muted">Work on cutting-edge technologies and innovative projects that make a difference.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="benefit-card text-center">
+                        <div class="benefit-icon mb-3">
+                            <i class="fas fa-globe text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Global Impact</h5>
+                        <p class="text-muted">Join a team that serves clients worldwide and creates solutions with global reach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Products</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Web Development</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Mobile Apps</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">SEO Services</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">UI/UX Design</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="help-center.html" class="text-light text-decoration-none">Help Center</a></li>
+                        <li><a href="career.html" class="text-light text-decoration-none">Career</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">FAQs</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Portfolio</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Projects</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Clients</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Showcase</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Active Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Contact Info</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope me-2"></i>info@Techmaria.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+92 300 1234567 (Pakistan)</p>
+                        <p><i class="fas fa-phone me-2"></i>+1 555 1234567 (USA)</p>
+                        <p><i class="fas fa-phone me-2"></i>+39 123 456789 (Italy)</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Lahore, Pakistan</p>
+                    </div>
+                    
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-messenger"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Techmaria. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-light text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Job Details Modal -->
+    <div class="modal fade" id="jobDetailsModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalJobTitle">Job Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="modalJobContent">
+                    <!-- Job details will be loaded here -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" id="modalApplyBtn">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="career.js"></script>
+</body>
+</html> 

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo1.jpeg" alt="Tech Maria Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle" href="#" id="discoverDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-compass me-1"></i>Discover
+                        </a>
+                        <div class="dropdown-menu mega-menu p-4" aria-labelledby="discoverDropdown">
+                            <div class="row">
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Products</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="services.html">Services</a></li>
+                                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Company</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="about.html">About</a></li>
+                                        <li><a class="dropdown-item" href="company.html">Company Information</a></li>
+                                        <li><a class="dropdown-item" href="help-center.html">Help Center</a></li>
+                                        <li><a class="dropdown-item" href="career.html">Career</a></li>
+                                        <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Resources</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="blogs.html">Blog</a></li>
+                                        <li><a class="dropdown-item" href="customer-reviews.html">Customer Reviews</a></li>
+                                        <li><a class="dropdown-item" href="policy.html">Policy</a></li>
+                                        <li><a class="dropdown-item" href="documentation.html">Documentation</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12">
+                                    <div class="mega-menu-heading">Portfolio</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="project.html">Projects</a></li>
+                                        <li><a class="dropdown-item" href="client.html">Clients</a></li>
+                                        <li><a class="dropdown-item" href="showcase.html">Showcase</a></li>
+                                        <li><a class="dropdown-item" href="active-project.html">Active Projects</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a class="btn btn-primary" href="login.html">
+                        <i class="fas fa-sign-in-alt me-1"></i>Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Slider -->
+    <section class="banner-slider">
+        <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="banner-content">
+                        <div class="container">
+                            <div class="row align-items-center min-vh-100">
+                                <div class="col-lg-6">
+                                    <h1 class="display-4 fw-bold text-primary mb-4">Welcome to Tech Maria</h1>
+                                    
+                                     <h2 class="h3 text-secondary mb-3">Innovative <span>IT Solutions</span> for Your Business Growth</h2>
+                                    
+
+                                     <p class="lead mb-4">We provide cutting-edge technology solutions to help businesses transform and thrive in the digital age.</p>
+                                    <div class="d-flex gap-3">
+                                        <a href="quote.html" class="btn btn-primary btn-lg">
+                                            <i class="fas fa-quote-left me-2"></i>Get Quote
+                                        </a>
+                                        <a href="products.html" class="btn btn-outline-primary btn-lg">
+                                            <i class="fas fa-box me-2"></i>Products
+                                        </a>
+                                    </div>
+                                    <div class="social-icons mt-4">
+                                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <img src="banner.avif" alt="Tech Solutions" class="img-fluid rounded">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="banner-content">
+                        <div class="container">
+                            <div class="row align-items-center min-vh-100">
+                                <div class="col-lg-6">
+                                    <h1 class="display-4 fw-bold text-primary mb-4">Digital Transformation</h1>
+                                    <h2 class="h3 text-secondary mb-3">Empowering Businesses with Technology</h2>
+                                    <p class="lead mb-4">Transform your business with our cutting-edge digital solutions. From web development to mobile apps, we deliver excellence.</p>
+                                    <div class="d-flex gap-3">
+                                        <button class="btn btn-primary btn-lg">
+                                            <i class="fas fa-rocket me-2"></i>Start Project
+                                        </button>
+                                        <button class="btn btn-outline-primary btn-lg">
+                                            <i class="fas fa-users me-2"></i>Our Team
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <img src="banner2.webp" alt="Digital Transformation" class="img-fluid rounded">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Products Section -->
+    <section class="products-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-primary">Our Services</h2>
+                <p class="lead text-muted">We offer a wide range of IT services designed to help your business succeed in today's digital landscape.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="service-icon mb-3">
+                                    <i class="fas fa-globe text-primary"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">Web Development</h5>
+                                <p class="card-text text-muted">Custom websites and web applications built with modern technologies and best practices.</p>
+                                <button class="btn btn-outline-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="service-icon mb-3">
+                                    <i class="fas fa-mobile-alt text-primary"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">Mobile Apps</h5>
+                                <p class="card-text text-muted">Native and cross-platform mobile applications for iOS and Android platforms.</p>
+                                <button class="btn btn-outline-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="service-icon mb-3">
+                                    <i class="fas fa-search text-primary"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">SEO Services</h5>
+                                <p class="card-text text-muted">Search engine optimization to improve your website's visibility and rankings.</p>
+                                <button class="btn btn-outline-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="service-icon mb-3">
+                                    <i class="fas fa-palette text-primary"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">UI/UX Design</h5>
+                                <p class="card-text text-muted">Beautiful and intuitive user interfaces that enhance user experience.</p>
+                                <button class="btn btn-outline-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="service-icon mb-3">
+                                    <i class="fas fa-cloud text-primary"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">Cloud Solutions</h5>
+                                <p class="card-text text-muted">Scalable cloud infrastructure and migration services for modern businesses.</p>
+                                <button class="btn btn-outline-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="service-icon mb-3">
+                                    <i class="fas fa-shield-alt text-primary"></i>
+                                </div>
+                                <h5 class="card-title fw-bold">Cybersecurity</h5>
+                                <p class="card-text text-muted">Comprehensive security solutions to protect your digital assets and data.</p>
+                                <button class="btn btn-outline-primary">Learn More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button class="btn btn-primary btn-lg">View More</button>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Company Info Section -->
+    <section class="company-info py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold text-primary mb-4">About TechMaria</h2>
+                    <p class="lead mb-4">Founded in 2015, TechSolutions has been at the forefront of digital innovation, helping businesses across the globe transform their digital presence. We combine cutting-edge technology with creative solutions to deliver exceptional results.</p>
+                    
+                    <div class="row text-center">
+                        <div class="col-6">
+                            <div class="stat-item">
+                                <h3 class="text-primary fw-bold">500+</h3>
+                                <p class="text-muted">Happy Customers</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-item">
+                                <h3 class="text-primary fw-bold">25+</h3>
+                                <p class="text-muted">Countries Served</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-lg mt-4">
+                        <i class="fas fa-info-circle me-2"></i>Learn More
+                    </button>
+                </div>
+                <div class="col-lg-6">
+                    <img src="About TechSolutions.webp" alt="Company" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Service Section -->
+    <section class="best-service py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="software1.avif" alt="Featured Service" class="img-fluid rounded">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold text-primary mb-4">Our Premium Software Solution</h2>
+                    <h3 class="h4 text-secondary mb-3">Enterprise Management System</h3>
+                    <p class="lead mb-4">Our flagship enterprise management software helps businesses streamline operations, improve efficiency, and drive growth. Built with modern architecture and scalable design.</p>
+                    
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-primary btn-lg">
+                            <i class="fas fa-dollar-sign me-2"></i>View Pricing
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg">
+                             <i class="fas fa-info-circle me-2"></i>Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Premium App Solution Section -->
+    <section class="best-service py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <img src="app.webp" alt="Premium App Solution" class="img-fluid rounded">
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <h2 class="display-5 fw-bold text-primary mb-4">Our Premium App Solution</h2>
+                    <h3 class="h4 text-secondary mb-3">Mobile Application Suite</h3>
+                    <p class="lead mb-4">Our advanced mobile app solutions help businesses reach their customers on iOS and Android with seamless, high-performance applications tailored to your needs.</p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-primary btn-lg">
+                            <i class="fas fa-dollar-sign me-2"></i>View Pricing
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg">
+                            <i class="fas fa-info-circle me-2"></i>Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Premium SEO Solution Section -->
+    <section class="best-service py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="seo.webp" alt="Premium SEO Solution" class="img-fluid rounded">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold text-primary mb-4">Our Premium SEO Solution</h2>
+                    <h3 class="h4 text-secondary mb-3">SEO Optimization Suite</h3>
+                    <p class="lead mb-4">Boost your online presence and search engine rankings with our comprehensive SEO solutions, designed to drive organic traffic and maximize your business growth.</p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-primary btn-lg">
+                            <i class="fas fa-dollar-sign me-2"></i>View Pricing
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg">
+                            <i class="fas fa-info-circle me-2"></i>Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Slider -->
+    <section class="clients-slider py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-primary">Our Trusted Clients</h2>
+                <p class="lead text-muted">Companies that trust us with their digital transformation</p>
+            </div>
+            
+            <div class="clients-container">
+                <div class="client-item">
+                    <img src="client1.webp" alt="Client 1" class="img-fluid">
+                </div>
+                <div class="client-item">
+                    <img src="client2.webp" alt="Client 2" class="img-fluid">
+                </div>
+                <div class="client-item">
+                    <img src="client3.avif" alt="Client 3" class="img-fluid">
+                </div>
+                <div class="client-item">
+                    <img src="client4.webp" alt="Client 4" class="img-fluid">
+                </div>
+                <div class="client-item">
+                    <img src="client5.webp" alt="Client 5" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-primary">What Our Clients Say</h2>
+                <p class="lead text-muted">Real feedback from satisfied customers</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="stars mb-3">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <p class="card-text">"TechSolutions transformed our business with their innovative web solutions. The team is professional and delivers exceptional results."</p>
+                                <div class="client-info">
+                                    <img src="TechCorp.webp" alt="John Doe" class="rounded-circle mb-2">
+                                    <h6 class="mb-0">John Doe</h6>
+                                    <small class="text-muted">CEO, TechCorp</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card elevated">
+                        <div class="card h-100 border-0 shadow">
+                            <div class="card-body text-center p-4">
+                                <div class="stars mb-3">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <p class="card-text">"Outstanding service and support! The mobile app they developed for us exceeded all expectations and helped us increase our user base by 300%."</p>
+                                <div class="client-info">
+                                    <img src="Founder.avif" alt="Sarah Smith" class="rounded-circle mb-2">
+                                    <h6 class="mb-0">Sarah Smith</h6>
+                                    <small class="text-muted">Founder, StartupXYZ</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <div class="stars mb-3">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <p class="card-text">"Professional team with excellent communication. They delivered our project on time and within budget. Highly recommended!"</p>
+                                <div class="client-info">
+                                    <img src="CTO.webp" alt="Mike Johnson" class="rounded-circle mb-2">
+                                    <h6 class="mb-0">Mike Johnson</h6>
+                                    <small class="text-muted">CTO, DigitalFirst</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Head of Departments -->
+    <section class="departments py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold text-primary">Meet Our Department Heads</h2>
+                <p class="lead text-muted">Experienced leaders driving innovation</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="department-head">
+                        <div class="card border-0 shadow-sm text-center">
+                            <div class="card-body p-4">
+                                <img src="Ahmed Hassan.webp" alt="Ahmed Hassan" class="rounded-circle mb-3">
+                                <h5 class="card-title">Ahmed Hassan</h5>
+                                <p class="text-muted">Head of Development</p>
+                                <p class="small text-muted">8+ years experience in full-stack development</p>
+                                <div class="social-links">
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="text-primary"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="department-head">
+                        <div class="card border-0 shadow-sm text-center">
+                            <div class="card-body p-4">
+                                <img src="Fatima Shah.avif" alt="Fatima Shah" class="rounded-circle mb-3">
+                                <h5 class="card-title">Fatima Shah</h5>
+                                <p class="text-muted">Head of Design</p>
+                                <p class="small text-muted">6+ years experience in UI/UX design</p>
+                                <div class="social-links">
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-dribbble"></i></a>
+                                    <a href="#" class="text-primary"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="department-head">
+                        <div class="card border-0 shadow-sm text-center">
+                            <div class="card-body p-4">
+                                <img src="ali.avif" alt="Ali Khan" class="rounded-circle mb-3">
+                                <h5 class="card-title">Ali Khan</h5>
+                                <p class="text-muted">Head of Marketing</p>
+                                <p class="small text-muted">7+ years experience in digital marketing</p>
+                                <div class="social-links">
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="text-primary"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="department-head">
+                        <div class="card border-0 shadow-sm text-center">
+                            <div class="card-body p-4">
+                                <img src="Zara Ahmed.avif" alt="Zara Ahmed" class="rounded-circle mb-3">
+                                <h5 class="card-title">Zara Ahmed</h5>
+                                <p class="text-muted">Head of Operations</p>
+                                <p class="small text-muted">5+ years experience in project management</p>
+                                <div class="social-links">
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="text-primary me-2"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="text-primary"><i class="fas fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Products</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Web Development</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Mobile Apps</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">SEO Services</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">UI/UX Design</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="company.html" class="text-light text-decoration-none">Company Information</a></li>
+                        <li><a href="help-center.html" class="text-light text-decoration-none">Help Center</a></li>
+                        <li><a href="career.html" class="text-light text-decoration-none">Career</a></li>
+                        <li><a href="faqs.html" class="text-light text-decoration-none">FAQs</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Portfolio</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Projects</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Clients</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Showcase</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Active Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Contact Info</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope me-2"></i>info@Techmaria.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+92 300 1234567 (Pakistan)</p>
+                        <p><i class="fas fa-phone me-2"></i>+1 555 1234567 (USA)</p>
+                        <p><i class="fas fa-phone me-2"></i>+39 123 456789 (Italy)</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Lahore, Pakistan</p>
+                    </div>
+                    
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-threads"></i></a> -->
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-messenger"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-fiverr"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-upwork"></i></a> -->
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Techmaria. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-light text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        console.log("Dashboard JS loaded");
+    </script>
+
+</body>
+</html> 

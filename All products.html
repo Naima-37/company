@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <style>
+        .product-card img {
+            max-height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .product-card {
+            transition: box-shadow 0.2s;
+        }
+        .product-card:hover {
+            box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+        }
+        .filter-bar {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        *:focus {
+            outline: none !important;
+            box-shadow: none !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <img src="logo1.jpeg" alt="Tech Maria Logo" class="sidebar-logo">
+                    <h4 class="company-name">Tech Maria</h4>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="sidebar-section">MAIN MENU</li>
+                    <li class="nav-item"><a href="dashboard.html" class="nav-link"><i class="fas fa-tachometer-alt"></i>Dashboard</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link"><i class="fas fa-cogs"></i>Services and Products </a></li>
+                    <li class="nav-item"><a href="related-service.html" class="nav-link"><i class="fas fa-link"></i>Related Service</a></li>
+                    <li class="nav-item"><a href="project-updates.html" class="nav-link"><i class="fas fa-project-diagram"></i>Project Updates</a></li>
+                    <li class="nav-item"><a href="payment.html" class="nav-link"><i class="fas fa-credit-card"></i>Payment</a></li>
+                    <li class="nav-item"><a href="meeting.html" class="nav-link"><i class="fas fa-calendar-alt"></i>Meeting</a></li>
+                    <li class="sidebar-section">HELP & SUPPORT</li>
+                    <li class="nav-item"><a href="setting.html" class="nav-link"><i class="fas fa-cog"></i>Setting</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#logout" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle" id="sidebarToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+                <div class="header-right">
+                    <!-- Notifications -->
+                    <div class="notification-dropdown">
+                        <button class="notification-btn" id="notificationBtn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">3</span>
+                        </button>
+                        <div class="notification-dropdown-menu" id="notificationDropdown">
+                            <div class="notification-header">
+                                <h6>Notifications</h6>
+                                <span class="notification-count">3 new</span>
+                            </div>
+                            <div class="notification-list">
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-project-diagram text-primary"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">Project "E-Commerce Platform" has been updated</p>
+                                        <span class="notification-time">2 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-credit-card text-warning"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">Payment reminder: Invoice #1234 due in 3 days</p>
+                                        <span class="notification-time">4 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-star text-success"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">New review received for your service</p>
+                                        <span class="notification-time">1 day ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notification-footer">
+                                <a href="#view-all" class="view-all-link">View All Notifications</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Theme Toggle -->
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <!-- Profile Dropdown -->
+                    <div class="profile-dropdown">
+                        <button class="profile-btn" id="profileBtn">
+                            <img src="Founder.avif" alt="Profile" class="profile-image">
+                        </button>
+                        <div class="profile-dropdown-menu" id="profileDropdown">
+                            <div class="profile-header">
+                                <img src="Founder.avif" alt="Profile" class="profile-image-large">
+                                <div class="profile-info">
+                                    <h6>Asawar Ahmad</h6>
+                                    <span>Client</span>
+                                </div>
+                            </div>
+                            <div class="profile-menu">
+                                <a href="#settings" class="profile-menu-item">
+                                    <i class="fas fa-cog"></i>
+                                    <span>Settings</span>
+                                </a>
+                                <a href="#change-password" class="profile-menu-item">
+                                    <i class="fas fa-key"></i>
+                                    <span>Change Password</span>
+                                </a>
+                                <a href="#contact-us" class="profile-menu-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Contact Us</span>
+                                </a>
+                                <div class="profile-menu-divider"></div>
+                                <a href="#logout" class="profile-menu-item text-danger">
+                                    <i class="fas fa-sign-out-alt"></i>
+                                    <span>Log out</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- All Products Section -->
+            <div class="dashboard-content">
+                <div class="container-fluid">
+                    <h2 class="mb-4 mt-2 text-center" style="font-weight:700; color:#2d3a4a;">All Projects</h2>
+                    <div class="row g-4">
+                        <!-- Example Product Card Start -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card product-card text-center p-3">
+                                <img src="E-Commerce.avif" alt="E-Commerce Platform" class="img-fluid rounded mb-3" style="max-height:160px; object-fit:cover;">
+                                <h5 class="mb-1">E-Commerce Platform</h5>
+                                <div class="text-muted mb-1">Serial #: 001</div>
+                                <p class="mb-2">A modern e-commerce solution for online businesses with payment gateway integration.</p>
+                                <a href="project-detail.html?project=1" class="btn btn-primary">Details</a>
+                            </div>
+                        </div>
+                        <!-- Example Product Card End -->
+                        <!-- More cards can be added here -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card product-card text-center p-3">
+                                <img src="Fleet Management System.webp" alt="Fleet Management" class="img-fluid rounded mb-3" style="max-height:160px; object-fit:cover;">
+                                <h5 class="mb-1">Fleet Management System</h5>
+                                <div class="text-muted mb-1">Serial #: 002</div>
+                                <p class="mb-2">Track, manage, and optimize your vehicle fleet with real-time analytics and reporting.</p>
+                                <a href="project-detail.html?project=2" class="btn btn-primary">Details</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card product-card text-center p-3">
+                                <img src="Smart City Dashboard.webp" alt="Smart City Dashboard" class="img-fluid rounded mb-3" style="max-height:160px; object-fit:cover;">
+                                <h5 class="mb-1">Smart City Dashboard</h5>
+                                <div class="text-muted mb-1">Serial #: 003</div>
+                                <p class="mb-2">Centralized dashboard for city management, IoT integration, and live monitoring.</p>
+                                <a href="project-detail.html?project=3" class="btn btn-primary">Details</a>
+                            </div>
+                        </div>
+                        <!-- Add more product cards as needed -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright-text">
+                        © 2024 Tech Maria. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p class="client-text">
+                        This panel for <strong>Asawar Ahmad</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html> 

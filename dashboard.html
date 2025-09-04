@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <img src="logo1.jpeg" alt="Tech Maria Logo" class="sidebar-logo">
+                    <h4 class="company-name">Tech Maria</h4>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="sidebar-section">MAIN MENU</li>
+                    <li class="nav-item active"><a href="#dashboard" class="nav-link"><i class="fas fa-tachometer-alt"></i>Dashboard</a></li>
+                    <li class="nav-item"><a href="#service" class="nav-link"><i class="fas fa-cogs"></i>Services and Products </a></li>
+                    <li class="nav-item"><a href="#related-service" class="nav-link"><i class="fas fa-link"></i>Related Service</a></li>
+                    <li class="nav-item"><a href="#project-updates" class="nav-link"><i class="fas fa-project-diagram"></i>Project Updates</a></li>
+                    <li class="nav-item"><a href="#payment" class="nav-link"><i class="fas fa-credit-card"></i>Payment</a></li>
+                    <li class="nav-item"><a href="#meeting" class="nav-link"><i class="fas fa-calendar-alt"></i>Meeting</a></li>
+                    <li class="sidebar-section">HELP & SUPPORT</li>
+                    <li class="nav-item"><a href="#help-desk" class="nav-link"><i class="fas fa-headset"></i>Help Desk</a></li>
+                    <li class="nav-item"><a href="#setting" class="nav-link"><i class="fas fa-cog"></i>Setting</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#logout" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Log out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle" id="sidebarToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+                
+                <div class="header-right">
+                    <!-- Notifications -->
+                    <div class="notification-dropdown">
+                        <button class="notification-btn" id="notificationBtn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">3</span>
+                        </button>
+                        <div class="notification-dropdown-menu" id="notificationDropdown">
+                            <div class="notification-header">
+                                <h6>Notifications</h6>
+                                <span class="notification-count">3 new</span>
+                            </div>
+                            <div class="notification-list">
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-project-diagram text-primary"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">Project "E-Commerce Platform" has been updated</p>
+                                        <span class="notification-time">2 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-credit-card text-warning"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">Payment reminder: Invoice #1234 due in 3 days</p>
+                                        <span class="notification-time">4 hours ago</span>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-star text-success"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">New review received for your service</p>
+                                        <span class="notification-time">1 day ago</span>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-envelope text-info"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">Follow-up message from client</p>
+                                        <span class="notification-time">2 days ago</span>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon">
+                                        <i class="fas fa-cog text-secondary"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <p class="notification-text">System maintenance scheduled</p>
+                                        <span class="notification-time">3 days ago</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notification-footer">
+                                <a href="#view-all" class="view-all-link">View All Notifications</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Theme Toggle -->
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+
+                    <!-- Profile Dropdown -->
+                    <div class="profile-dropdown">
+                        <button class="profile-btn" id="profileBtn">
+                            <img src="Founder.avif" alt="Profile" class="profile-image">
+                        </button>
+                        <div class="profile-dropdown-menu" id="profileDropdown">
+                            <div class="profile-header">
+                                <img src="Founder.avif" alt="Profile" class="profile-image-large">
+                                <div class="profile-info">
+                                    <h6>Asawar Ahmad</h6>
+                                    <span>Client</span>
+                                </div>
+                            </div>
+                            <div class="profile-menu">
+                                <a href="#settings" class="profile-menu-item">
+                                    <i class="fas fa-cog"></i>
+                                    <span>Settings</span>
+                                </a>
+                                <a href="#change-password" class="profile-menu-item">
+                                    <i class="fas fa-key"></i>
+                                    <span>Change Password</span>
+                                </a>
+                                <a href="#contact-us" class="profile-menu-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Contact Us</span>
+                                </a>
+                                <div class="profile-menu-divider"></div>
+                                <a href="#logout" class="profile-menu-item text-danger">
+                                    <i class="fas fa-sign-out-alt"></i>
+                                    <span>Log out</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12">
+                            <h1 class="dashboard-title">Welcome back, Asawar Ahmad!</h1>
+                            <p class="dashboard-subtitle">Here's what's happening with your projects today.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Banner/Slider Section -->
+                    <div class="row mb-4" id="bannerSection" style="display: none;">
+                        <!-- Banner removed as requested -->
+                    </div>
+                    
+                    <!-- Top Row - 3 Cards -->
+                    <div class="row g-4 mb-4">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card clickable-card" onclick="navigateToProjects('all')">
+                                <div class="card-icon">
+                                    <i class="fas fa-project-diagram"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>25</h3>
+                                    <p>Total Projects</p>
+                                    <small class="text-muted">Click to view all projects</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card clickable-card" onclick="navigateToProjects('in-process')">
+                                <div class="card-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>8</h3>
+                                    <p>In Process Projects</p>
+                                    <small class="text-muted">Click to view in-process projects</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card clickable-card" onclick="navigateToProjects('complete')">
+                                <div class="card-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>17</h3>
+                                    <p>Complete Projects</p>
+                                    <small class="text-muted">Click to view completed projects</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Offer Line/Slider between cards -->
+                    <div class="row mb-4">
+                        <div class="col-12">
+                            <div class="dashboard-offer-line text-center">
+                                <div class="offer-slider">
+                                    <span><i class="fas fa-bolt"></i> <strong>Special Offer:</strong> Get 20% OFF on all services this month! <a href="#" class="offer-link">Learn More</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Bottom Row - 3 Cards -->
+                    <div class="row g-4">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card clickable-card" onclick="navigateToProjectUpdates()">
+                                <div class="card-icon">
+                                    <i class="fas fa-tasks"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>E-Commerce Platform</h3>
+                                    <p>Current Project</p>
+                                    <small class="text-muted">Click to view project updates</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card clickable-card">
+                                <div class="card-icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>$15,420</h3>
+                                    <p>Total Revenue</p>
+                                    <small class="text-muted">This month</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="dashboard-card clickable-card">
+                                <div class="card-icon">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>4.8</h3>
+                                    <p>Average Rating</p>
+                                    <small class="text-muted">Based on 127 reviews</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright-text">
+                        © 2024 Tech Maria. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p class="client-text">
+                        This panel for <strong>Asawar Ahmad</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html> 

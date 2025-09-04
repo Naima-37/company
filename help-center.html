@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Center - Tech Maria</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="help-center.css">
+</head>
+<body class="light-theme">
+  <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo1.jpeg" alt="Tech Maria Logo" class="navbar-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item dropdown position-static">
+                        <a class="nav-link dropdown-toggle" href="#" id="discoverDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-compass me-1"></i>Discover
+                        </a>
+                        <div class="dropdown-menu mega-menu p-4" aria-labelledby="discoverDropdown">
+                            <div class="row">
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Products</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="services.html">Services</a></li>
+                                        <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Company</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="about.html">About</a></li>
+                                        <li><a class="dropdown-item" href="company.html">Company Information</a></li>
+                                        <li><a class="dropdown-item" href="help-center.html">Help Center</a></li>
+                                        <li><a class="dropdown-item" href="career.html">Career</a></li>
+                                        <li><a class="dropdown-item" href="faqs.html">FAQs</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12 mb-3 mb-md-0">
+                                    <div class="mega-menu-heading">Resources</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="blogs.html">Blog</a></li>
+                                        <li><a class="dropdown-item" href="customer-reviews.html">Customer Reviews</a></li>
+                                        <li><a class="dropdown-item" href="policy.html">Policy</a></li>
+                                        <li><a class="dropdown-item" href="documentation.html">Documentation</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-3 col-12">
+                                    <div class="mega-menu-heading">Portfolio</div>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="project.html">Projects</a></li>
+                                        <li><a class="dropdown-item" href="client.html">Clients</a></li>
+                                        <li><a class="dropdown-item" href="showcase.html">Showcase</a></li>
+                                        <li><a class="dropdown-item" href="active-project.html">Active Projects</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-3" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a class="btn btn-primary" href="login.html">
+                        <i class="fas fa-sign-in-alt me-1"></i>Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Help Center Header -->
+    <section class="help-header">
+        <div class="container">
+            <div class="row align-items-center min-vh-50">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold text-primary mb-4">
+                        <i class="fas fa-headset me-3"></i>Help Center
+                    </h1>
+                    <p class="lead text-muted mb-4">Get support from our expert team. We're here to help you 24/7.</p>
+                    <div class="search-box">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="Search for help articles...">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Help Center Content -->
+    <section class="help-content py-5">
+        <div class="container-fluid">
+            <div class="row">
+                <!-- Sidebar -->
+                <div class="col-lg-3">
+                    <div class="help-sidebar">
+                        <!-- Department Heads -->
+                        <div class="sidebar-section">
+                            <h5 class="sidebar-title">
+                                <i class="fas fa-users-cog me-2"></i>Department Heads
+                            </h5>
+                            <div class="department-heads">
+                                <div class="dept-head-card" data-dept="technical">
+                                    <div class="dept-head-info">
+                                        <img src="CTO.webp" alt="CTO" class="dept-head-avatar">
+                                        <div class="dept-head-details">
+                                            <h6 class="dept-head-name">Ahmed Hassan</h6>
+                                            <p class="dept-head-role">CTO</p>
+                                            <span class="availability available">
+                                                <i class="fas fa-circle"></i> Available (9:00 AM - 6:00 PM)
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="dept-head-card" data-dept="marketing">
+                                    <div class="dept-head-info">
+                                        <img src="Marketing.avif" alt="Marketing Head" class="dept-head-avatar">
+                                        <div class="dept-head-details">
+                                            <h6 class="dept-head-name">Sarah Johnson</h6>
+                                            <p class="dept-head-role">Marketing Head</p>
+                                            <span class="availability available">
+                                                <i class="fas fa-circle"></i> Available (10:00 AM - 7:00 PM)
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="dept-head-card" data-dept="design">
+                                    <div class="dept-head-info">
+                                        <img src="Designer.avif" alt="Design Head" class="dept-head-avatar">
+                                        <div class="dept-head-details">
+                                            <h6 class="dept-head-name">Emma Wilson</h6>
+                                            <p class="dept-head-role">Design Head</p>
+                                            <span class="availability busy">
+                                                <i class="fas fa-circle"></i> Busy (11:00 AM - 8:00 PM)
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Department Support -->
+                        <div class="sidebar-section">
+                            <h5 class="sidebar-title">
+                                <i class="fas fa-hands-helping me-2"></i>Department Support
+                            </h5>
+                            <div class="support-staff">
+                                <div class="support-card" data-dept="technical">
+                                    <div class="support-info">
+                                        <img src="Senior Developer.avif" alt="Senior Developer" class="support-avatar">
+                                        <div class="support-details">
+                                            <h6 class="support-name">Michael Chen</h6>
+                                            <p class="support-role">Senior Developer</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="support-card" data-dept="customer">
+                                    <div class="support-info">
+                                        <img src="Support Manager.avif" alt="Support Manager" class="support-avatar">
+                                        <div class="support-details">
+                                            <h6 class="support-name">Fatima Shah</h6>
+                                            <p class="support-role">Support Manager</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="support-card" data-dept="customer">
+                                    <div class="support-info">
+                                        <img src="Zara Ahmed.avif" alt="Customer Care" class="support-avatar">
+                                        <div class="support-details">
+                                            <h6 class="support-name">Zara Ahmed</h6>
+                                            <p class="support-role">Customer Care</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Customer Department -->
+                        <div class="sidebar-section">
+                            <h5 class="sidebar-title">
+                                <i class="fas fa-user-friends me-2"></i>Customer Department
+                            </h5>
+                            <div class="customer-care">
+                                <div class="care-agent active" data-agent="fatima">
+                                    <div class="agent-info">
+                                        <img src="Support Manager.avif" alt="Fatima Shah" class="agent-avatar">
+                                        <div class="agent-details">
+                                            <h6 class="agent-name">Fatima Shah</h6>
+                                            <p class="agent-status active">
+                                                <i class="fas fa-circle"></i> Active
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="care-agent" data-agent="zara">
+                                    <div class="agent-info">
+                                        <img src="Zara Ahmed.avif" alt="Zara Ahmed" class="agent-avatar">
+                                        <div class="agent-details">
+                                            <h6 class="agent-name">Zara Ahmed</h6>
+                                            <p class="agent-status active">
+                                                <i class="fas fa-circle"></i> Active
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Chat Area -->
+                <div class="col-lg-9">
+                    <div class="chat-container">
+                        <!-- Agent Selection -->
+                        <div class="agent-selection" id="agentSelection">
+                            <div class="text-center">
+                                <h4 class="mb-4">Select a Support Agent</h4>
+                                <p class="text-muted mb-4">Choose from our available team members to start a conversation</p>
+                                <div class="agent-grid">
+                                    <div class="agent-option" data-agent="fatima">
+                                        <img src="Support Manager.avif" alt="Fatima Shah" class="agent-option-avatar">
+                                        <h6>Fatima Shah</h6>
+                                        <p>Support Manager</p>
+                                        <span class="status-badge active">Active</span>
+                                    </div>
+                                    <div class="agent-option" data-agent="zara">
+                                        <img src="Zara Ahmed.avif" alt="Zara Ahmed" class="agent-option-avatar">
+                                        <h6>Zara Ahmed</h6>
+                                        <p>Customer Care</p>
+                                        <span class="status-badge active">Active</span>
+                                    </div>
+                                    <div class="agent-option" data-agent="ahmed">
+                                        <img src="CTO.webp" alt="Ahmed Hassan" class="agent-option-avatar">
+                                        <h6>Ahmed Hassan</h6>
+                                        <p>CTO</p>
+                                        <span class="status-badge available">Available</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Client Form -->
+                        <div class="client-form" id="clientForm" style="display: none;">
+                            <div class="text-center">
+                                <h4 class="mb-4">Start a Conversation</h4>
+                                <p class="text-muted mb-4">Please provide your details to begin chatting</p>
+                                <form id="chatForm">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="clientName" class="form-label">Full Name</label>
+                                                <input type="text" class="form-control" id="clientName" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="clientEmail" class="form-label">Email Address</label>
+                                                <input type="email" class="form-control" id="clientEmail" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="clientSubject" class="form-label">Subject</label>
+                                        <input type="text" class="form-control" id="clientSubject" placeholder="Brief description of your issue">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">
+                                        <i class="fas fa-comments me-2"></i>Start Chat
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Chat Interface -->
+                        <div class="chat-interface" id="chatInterface" style="display: none;">
+                            <div class="chat-header">
+                                <div class="chat-agent-info">
+                                    <img src="" alt="" class="chat-agent-avatar" id="chatAgentAvatar">
+                                    <div class="chat-agent-details">
+                                        <h6 id="chatAgentName">Agent Name</h6>
+                                        <span class="chat-status" id="chatAgentStatus">Online</span>
+                                    </div>
+                                </div>
+                                <div class="chat-actions">
+                                    <button class="btn btn-sm btn-outline-secondary" id="endChat">
+                                        <i class="fas fa-times"></i> End Chat
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="chat-messages" id="chatMessages">
+                                <!-- Messages will be dynamically added here -->
+                            </div>
+
+                            <div class="chat-input">
+                                <div class="input-group">
+                                    <button class="btn btn-outline-secondary" type="button" id="attachFile">
+                                        <i class="fas fa-paperclip"></i>
+                                    </button>
+                                    <input type="file" id="fileInput" style="display: none;" accept="image/*,.pdf,.doc,.docx">
+                                    <input type="text" class="form-control" id="messageInput" placeholder="Type your message...">
+                                    <button class="btn btn-primary" type="button" id="sendMessage">
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Products</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Web Development</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Mobile Apps</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">SEO Services</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">UI/UX Design</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="help-center.html" class="text-light text-decoration-none">Help Center</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Career</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">FAQs</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Portfolio</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Projects</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Clients</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Showcase</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Active Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="text-primary mb-3">Contact Info</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope me-2"></i>info@Techmaria.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+92 300 1234567 (Pakistan)</p>
+                        <p><i class="fas fa-phone me-2"></i>+1 555 1234567 (USA)</p>
+                        <p><i class="fas fa-phone me-2"></i>+39 123 456789 (Italy)</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Lahore, Pakistan</p>
+                    </div>
+                    
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-light me-3"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-threads"></i></a> -->
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-messenger"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-fiverr"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-upwork"></i></a> -->
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Techmaria. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none me-3">Terms of Service</a>
+                    <a href="#" class="text-light text-decoration-none">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="help-center.js"></script>
+</body>
+</html> 

@@ -1,0 +1,86 @@
+/* Modern FAQs Accordion Styles */
+
+.faqs-section {
+    background: var(--light-bg);
+    padding: 60px 0 40px 0;
+}
+
+#faqsAccordion {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.accordion-item {
+    border: none;
+    border-radius: 16px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+    background: #fff;
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+}
+
+.accordion-item:hover {
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+
+.accordion-button {
+    background: #fff;
+    color: var(--text-dark);
+    font-weight: 600;
+    font-size: 1.15rem;
+    padding: 1.1rem 1.5rem;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.accordion-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--primary-color, #007bff);
+    background: #f5f7fa;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--primary-color);
+    background: #f5f7fa;
+    box-shadow: none;
+}
+
+.accordion-button .fa {
+    font-size: 1.3rem;
+    margin-right: 8px;
+}
+
+.accordion-body {
+    background: #fcfcfc;
+    padding: 1.5rem 2rem 1.5rem 2.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.accordion-body strong {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    color: var(--primary-color);
+    font-size: 1.05rem;
+}
+
+.accordion-body p {
+    margin-bottom: 0.7rem;
+    color: var(--text-dark);
+}
+
+@media (max-width: 600px) {
+    .accordion-body {
+        padding: 1rem 1rem 1rem 1.5rem;
+    }
+    .accordion-button {
+        font-size: 1rem;
+        padding: 0.9rem 1rem;
+    }
+} 
